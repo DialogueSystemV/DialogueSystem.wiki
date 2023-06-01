@@ -13,5 +13,8 @@ public enum QuestionEffect
 This is an example of a `QuestionAndAnswer` object being initialized. 
 ```csharp
 QuestionAndAnswer qanda = new QuestionAndAnswer("~g~You~s~: Do you know what happened to this person?",QuestionEffect.Neutral,
-              "~r~0~s~: I don't know, I just found them here and called you guys right away!");
+              "~r~John Doe~s~: I don't know, I just found them here and called you guys right away!");
 ```
+
+String interpolation is possible using QuestionAndAnswer. More information will be given in the `QuestionPool` class.
+
