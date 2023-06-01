@@ -1,7 +1,5 @@
 Documentation for DialogueSystem!
 By Roheat
-***
-
 This framework is meant to help **YOU** implement dialogue efficiently and easily. This framework allows for you to: 
 * Create questions with a specified effect:
   * **Positive** - Question will help build trust
