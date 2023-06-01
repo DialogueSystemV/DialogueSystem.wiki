@@ -52,4 +52,6 @@ pool.StringsToFormat = new string[] { _name };
 pool.FormatStrings();
 ```
 
+In the example, we only had 0s. If you wanted to replace a second item, you would add a 1 in the dialogue and add the second item into the array. The string that will be replaced corresponds to the array index.
+
 
