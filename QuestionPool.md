@@ -17,3 +17,6 @@ QuestionPool pool = new QuestionPool(
         }
     );
 ```
+***
+There are some helper methods for this class.
+- IsValidIndex
