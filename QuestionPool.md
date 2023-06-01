@@ -19,4 +19,7 @@ QuestionPool pool = new QuestionPool(
 ```
 ***
 There are some helper methods for this class.
-- IsValidIndex
+- `bool IsValidIndex(int index)` &rarr; Returns whether the index is valid in the `QuestionAndAnswer` list
+- `string GetAnswer(int index)`  &rarr; Returns the answer for a given index
+- `QuestionEffect GetEffect(int index)` &rarr; Returns the effect for a given index
+- `string GetQuestion(int index)`  &rarr; Returns the question for a given index
