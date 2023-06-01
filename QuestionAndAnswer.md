@@ -16,5 +16,5 @@ QuestionAndAnswer qanda = new QuestionAndAnswer("~g~You~s~: Do you know what hap
               "~r~John Doe~s~: I don't know, I just found them here and called you guys right away!");
 ```
 
-String interpolation is possible using QuestionAndAnswer. More information will be given in the `QuestionPool` class.
+String interpolation is possible using `QuestionAndAnswer`. More information will be given in the `QuestionPool` class.
 
