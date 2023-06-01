@@ -44,7 +44,9 @@ QuestionPool pool = new QuestionPool(
 
 In this example, there are 0s. Using the `FormatStrings()` method, those 0s will be replaced with the specified string. The specified string will be defined in a `string[]` which is defined as `StringsToFormat`. 
 
-In this example, the 0 will be the name of the suspect that we are talking to. The code below will define the array and call the method.
+In this example, the 0 will be the name of the suspect that we are talking to. The code below will define the array and call the method.  
+
+
 ```csharp
 pool.StringsToFormat = new string[] { _name };
 pool.FormatStrings();
