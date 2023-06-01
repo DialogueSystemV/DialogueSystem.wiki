@@ -1,0 +1,19 @@
+The `QuestionPool` class is a list of `QuestionAndAnswer` objects. This pool will be displayed as the choices the player can choose from.  
+
+This is how a `QuestionPool` would be initialized.  
+
+```csharp
+QuestionPool pool = new QuestionPool(
+        new List<QuestionAndAnswer>()
+        {
+            new QuestionAndAnswer("~g~You~s~: Do you know what happened to this person?",QuestionEffect.Neutral,
+                "~r~John Doe~s~: I don't know, I just found them here and called you guys right away!"),
+            new QuestionAndAnswer("~g~You~s~: Do you know who this is?",QuestionEffect.Neutral,
+                "~r~John Doe~s~: I don't know anything about them, sorry I wish I could help more."),
+            new QuestionAndAnswer("~g~You~s~: Where are you coming from?",QuestionEffect.Neutral,
+                "~r~John Doe~s~: That does not matter. Focus on the person that is lying on the floor DEAD RIGHT NOW!"),
+            new QuestionAndAnswer("~g~You~s~: You seem very agitated. Do you need some water or anything?", QuestionEffect.Neutral,
+                "~r~John Doe~s~: No. I am fine. Please leave. I do not want to talk to you anymore.")
+        }
+    );
+```
