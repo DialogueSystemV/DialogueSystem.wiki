@@ -18,3 +18,7 @@ As usual, there are helper methods and an event.
 * `CalculateFinalEffect(Action[] arrayOfEffects)` &rarr; This will calculate the final effect of the conversation, interrupt the conversation, and run the method specified.
 ***
 There is one event `OnTrustLevelChanged` that will return the new trust level which is a QuestionEffect.
+
+*** 
+
+THIS SYSTEM IS COMPLETELY OPTIONAL. THE DIALOGUE SYSTEM CAN BE USED WITHOUT THE TRUST SYTEM.
