@@ -16,5 +16,5 @@ TrustSystem trustSystem = new TrustSystem(new int[] {-3,0,3}, -5, 5, 0)
 As usual, there are helper methods and an event.
 * `CalculateEffect()` &rarr; Can be used at any time in order to calculate the trust level. Will return a QuestionEffect.
 * `CalculateFinalEffect(Action[] arrayOfEffects)` &rarr; This will calculate the final effect of the conversation, interrupt the conversation, and run the method specified.
-
+***
 There is one event `OnTrustLevelChanged` that will return the new trust level which is a QuestionEffect.
