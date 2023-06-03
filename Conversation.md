@@ -17,4 +17,11 @@ The first overload takes an integer parameter `numberOfQuestionsToAskPerPool`.  
 The second overload only has the remove boolean. It acts the same way as stated above. The `numberOfQuestionsToAskPerPool` will be automatically set to the number of questions that are in the pool.
 
 There are helper methods and an event that are in this class as well that can be used.
-* `InterruptConversation()` :arrow
+* `InterruptConversation()` &rarr; Allows for you to interrupt the conversation game fiber
+* `AddQuestionsToMenu(UIMenu menu, QuestionPool q)` &rarr; This will add all the questions from the given QuestionPool to the given UIMenu
+* `OnItemSelect(int index, QuestionPool q, bool removeQuestion)` &rarr; This method will take care of the OnItemSelect for you. *Should only be used if you are implementing an RNUI Menu*
+ ***
+
+There is also one event `OnQuestionSelect` that will return the `QuestionAndAnswer` that the player selected. This may or may not be useful to you and completely optional to use.
+
+
