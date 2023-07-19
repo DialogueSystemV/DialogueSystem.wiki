@@ -1,3 +1,4 @@
+SYSTEM NOT YET IMPLEMENTED INTO DIALOGUE SYSTEM 2.0
 This class may have piqued your interest when you were reading the Introduction page. This class will help you decide what scenario to choose instead of having random scenarios. 
 
 The trust system has one constructor with 5 parameters. The parameter list and example is as follows.
