@@ -4,17 +4,17 @@ In this photo, as you can see, the big circles are questions. In DialogueSystem,
 
 ## Properties
 
-### `public List<AnswerNode> possibleAnswers { get; set; }`
+### `List<AnswerNode> possibleAnswers`
 
 - **Description**: List of possible answers to the question.
   
-### `public bool removeQuestionAfterAsked { get; set; }`
+### `boolean removeQuestionAfterAsked`
 
 - **Description**: Indicates whether the question should be removed from the pool after being asked.
 
 ## Constructors
 
-### `public QuestionNode(string value, bool removeQuestionAfterAsked = false, params AnswerNode[] possibleAnswers) : base(value)`
+### `QuestionNode(string value, bool removeQuestionAfterAsked = false, params AnswerNode[] possibleAnswers)`
 
 - **Parameters**:
   - `value`: Question to be asked.
@@ -24,25 +24,19 @@ In this photo, as you can see, the big circles are questions. In DialogueSystem,
 
 ## Methods
 
-### `public AnswerNode ChooseQuestion(Graph graph)`
+### `AnswerNode ChooseQuestion(Graph graph)`
 
 - **Parameters**:
   - `graph`: Graph associated with the question.
 - **Returns**: The chosen `AnswerNode`.
 - **Description**: Chooses the answer to the question based on the probability of the answer and conditions provided.
 
-### `private AnswerNode ChooseAnswer()`
-
-- **Returns**: The chosen `AnswerNode`.
-- **Description**: Internal method to choose the answer based on probability and conditions.
-
-### `public override void ProcessEdit(Graph graph)`
-
+### `void ProcessEdit(Graph graph)`
 - **Parameters**:
   - `graph`: Graph associated with the question.
 - **Description**: Processes all links to be added and removed from the question.
 
-### `public bool HasBeenAnswered()`
+### `bool HasBeenAnswered()`
 
 - **Returns**: Boolean indicating whether the question has been answered.
 - **Description**: Checks if the question has been answered.
