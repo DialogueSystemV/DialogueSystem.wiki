@@ -1,7 +1,7 @@
 Documentation for DialogueSystem!
-By Roheat
+By Roheat & Vari
 This framework is meant to help **YOU** implement dialogue efficiently and easily. This framework allows for you to: 
-* Create questions with a specified effect:
+* NOT YET IMPLEMENTED - Create questions with a specified effect:
   * **Positive** - Question will help build trust
   * **Neutral** - No gain or loss
   * **Negative** - Decreases trust between player and other ped
