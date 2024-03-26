@@ -26,14 +26,14 @@ The `Graph` class represents a graph structure that manages nodes (questions) an
 - **Parameters**:
   - `fromNode`: `QuestionNode` - The source node.
   - `toNode`: `QuestionNode` - The destination node.
-- **Description**: Adds an edge between the specified nodes.
+- **Description**: Adds a(n) link(edge) between the specified nodes.
 
 #### `void RemoveLink(QuestionNode fromNode, QuestionNode toNode)`
 
 - **Parameters**:
   - `fromNode`: `QuestionNode` - The source node.
   - `toNode`: `QuestionNode` - The destination node.
-- **Description**: Removes the edge between the specified nodes.
+- **Description**: Removes the link(edge) between the specified nodes.
 
 #### `List<QuestionNode> GetAllConnectedQuestionsFromNode(QuestionNode n)`
 
@@ -46,5 +46,5 @@ The `Graph` class represents a graph structure that manages nodes (questions) an
 
 - **Parameters**:
   - `n`: `QuestionNode` - The node to remove all links from.
-- **Description**: Removes all links (edges) connected to the specified node.
+- **Description**: Removes all links(edges) connected to the specified node.
 
