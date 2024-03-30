@@ -41,6 +41,12 @@ In this photo, as you can see, the big circles are questions. In DialogueSystem,
 - **Returns**: Boolean indicating whether the question has been answered.
 - **Description**: Checks if the question has been answered.
 
+### Examples
+```cs
+// an1 and an2 are AnswerNodes. We will go through what those are in the next page.
+QuestionNode node1 = new QuestionNode("What is your name?",false, an1, an2);
+```
+
 ### Exceptions
 - `NoValidAnswerException`: Thrown when there is no valid answer for the question.
 
