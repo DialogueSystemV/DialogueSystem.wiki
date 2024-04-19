@@ -5,3 +5,4 @@
 ### 4. [AnswerNode](https://github.com/DialogueSystemV/DialogueSystem/wiki/AnswerNode)
 ### 5. [Graph Config](https://github.com/DialogueSystemV/DialogueSystem/wiki/Graph-Config)
 ### 6. [Graph](https://github.com/DialogueSystemV/DialogueSystem/wiki/Graph)
+### 7. [Conversation](https://github.com/DialogueSystemV/DialogueSystem/wiki/Conversation)
