@@ -82,4 +82,4 @@ config.AddVariable("fav", "favorite");
 Graph graph = new Graph(nodes,edges, config);
 ```
 
-## The order of AnswerNodes and QuestionNodes matter a lot. I highly recommend making a diagram before starting to code this.
+### The order of AnswerNodes and QuestionNodes matter a lot. I highly recommend making a diagram before starting to code this so it is less of a mess when coding. Start from the end of the conversation and go backwards. It will reduce the chance of not having a Node present that is needed for another Node when trying to remove/add Nodes based on a Node that has been chosen
