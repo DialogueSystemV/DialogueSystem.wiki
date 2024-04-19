@@ -38,3 +38,10 @@ The `GraphConfig` class represents a configuration for the `Graph` class, allowi
   - `node`: `Node` - The node in which the variables will be replaced.
 - **Description**: Replaces all the variables in the node with the values in the configuration.
 
+### Examples
+```cs
+// This will replace all uses of the word fav with favorite
+GraphConfig config = new GraphConfig();
+config.AddVariable("fav", "favorite");
+```
+
