@@ -15,7 +15,7 @@ The `Graph` class represents a graph structure that manages nodes (questions) an
 
 - **Parameters**:
   - `nodes`: `List<QuestionNode>` - List of nodes to add to the graph.
-  - `edges`: `HashSet<Edge>` - Set of edges to add to the graph.
+  - `links`: `HashSet<Edge>` - Set of edges to add to the graph. **Edges and Links are the same thing. It might be easier to think of Edges as links from question to question instead of as Edges.**
   - `config`: `GraphConfig` - Graph configuration for variables in questions and answers.
 - **Description**: Initializes a new instance of the `Graph` class with the specified nodes, edges, and configuration.
 
@@ -48,3 +48,38 @@ The `Graph` class represents a graph structure that manages nodes (questions) an
   - `n`: `QuestionNode` - The node to remove all links from.
 - **Description**: Removes all links(edges) connected to the specified node.
 
+### Example
+```cs
+AnswerNode an1 = new AnswerNode("Roheat", 40);
+AnswerNode an2 = new AnswerNode("Rohit", 60);
+AnswerNode an3 = new AnswerNode("Mission Impossible", 50);
+AnswerNode an4 = new AnswerNode("Star Wars", 50);
+AnswerNode an5 = new AnswerNode("French Fries", 50);
+AnswerNode an6 = new AnswerNode("Pancake", 50);
+
+QuestionNode node1 = new QuestionNode("What is your name?",false, an1, an2);
+QuestionNode node3 = new QuestionNode("What is your fav movie?", false, an3, an4);
+QuestionNode node4 = new QuestionNode("What is your fav food?", false, an5, an6);
+    
+
+// Making the Edges(**or Links**, synonymous)
+Edge edge1 = new Edge(node1, node3);
+Edge edge2 = new Edge(node1, node4);
+var nodes = new List<QuestionNode>()
+{
+    node1, node3, node4
+};
+var edges = new HashSet<Edge>()
+{
+    edge1, edge2
+};
+
+// Making the GraphConfig and adding a FindAndReplace variable.
+GraphConfig config = new GraphConfig();
+config.AddVariable("fav", "favorite");
+
+
+Graph graph = new Graph(nodes,edges, config);
+```
+
+## The order of AnswerNodes and QuestionNodes matter a lot. I highly recommend making a diagram before starting to code this.
