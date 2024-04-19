@@ -61,6 +61,6 @@ If you wanted multiple starting points a Player can start from, you would just a
 ```cs
 // Code from Graph class
 Conversation convo = new Conversation(graph, MainMenu, node1, node2, node3, node4);
-convo.Init()
-convo.Run()
+convo.Init();
+convo.Run();
 ```
