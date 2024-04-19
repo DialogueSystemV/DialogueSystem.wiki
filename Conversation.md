@@ -48,3 +48,17 @@ The `Conversation` class represents a conversation in a dialogue system. It mana
 #### `public void Run()`
 
 - **Description**: Runs the conversation by subscribing to the menu item select event. Ends the conversation by closing the menu, resetting the chosen answers, and raising the conversation ended event.
+
+
+### Examples
+Expands upon the Graph made in the Graph class documentation.
+```cs
+// Code from Graph class
+Conversation convo = new Conversation(graph, MainMenu, node1);
+```
+
+If you wanted multiple starting points a Player can start from, you would just add more arguments to the end.
+```cs
+// Code from Graph class
+Conversation convo = new Conversation(graph, MainMenu, node1, node2, node3, node4);
+```
