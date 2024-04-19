@@ -44,4 +44,6 @@ The `GraphConfig` class represents a configuration for the `Graph` class, allowi
 GraphConfig config = new GraphConfig();
 config.AddVariable("fav", "favorite");
 ```
-
+### Explanation
+If our question was: "What is your fav movie?"
+After the GraphConfig does its magic, the new question will be: "What is your favorite movie?"
