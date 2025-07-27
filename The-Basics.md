@@ -7,7 +7,7 @@ Conversation convo = Loader.LoadDialogue(string filePath, UIMenu menu);
 convo.Init();
 convo.Run();
 ```
-**Something to note about the file path. if your filepath was `Plugins/DialogueSystem/AwesomeCalloutPack/CarTheft/dialogue.json`, all you would have to put in Loader.LoadDialogue is `AwesomeCalloutPack/CarTheft/dialogue.json`.**
+**Something to note about the file path: If your filepath was `Plugins/DialogueSystem/AwesomeCalloutPack/CarTheft/dialogue.json`, all you would have to put in Loader.LoadDialogue is `AwesomeCalloutPack/CarTheft/dialogue.json`.**
 
 ### Loading Dialogue
 ```cs
