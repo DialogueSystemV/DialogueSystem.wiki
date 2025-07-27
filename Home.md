@@ -1,5 +1,5 @@
 # Documentation for DialogueSystem
-> By Roheat & Vari
+> By Rohit & Vari
 
 This framework is meant to help **YOU** implement dialogue efficiently and easily. This framework allows for you to: 
 * Create questions that can have multiple answers
