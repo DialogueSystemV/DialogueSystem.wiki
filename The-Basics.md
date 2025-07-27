@@ -7,7 +7,7 @@ Conversation convo = Loader.LoadDialogue(string filePath, UIMenu menu);
 convo.Init();
 convo.Run();
 ```
-**All dialogue must be present within the `Plugins/DialogueSystem` folder. Thus, when inputting your file path, please remove that. For example, if your filepath was `Plugins/DialogueSystem/AwesomeCalloutPack/CarTheft/dialogue.json`, all you would have to put in Loader.LoadDialogue is `AwesomeCalloutPack/CarTheft/dialogue.json`.**
+**Something to note about the file path. if your filepath was `Plugins/DialogueSystem/AwesomeCalloutPack/CarTheft/dialogue.json`, all you would have to put in Loader.LoadDialogue is `AwesomeCalloutPack/CarTheft/dialogue.json`.**
 
 ### Loading Dialogue
 ```cs
