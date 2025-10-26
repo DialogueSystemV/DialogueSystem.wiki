@@ -1,6 +1,6 @@
-By Rohit & Vari
 
 ## Dialogue System Overview
+By Rohit & Vari
 
 The **DialogueSystem** serves as a dynamic pool of questions that drive interactive conversations between the player and NPCs. Each question includes a set of **possible answers**, and these elements are **interconnected** to form a branching dialogue network.  
 
