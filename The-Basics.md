@@ -23,4 +23,4 @@ convo.Run();
 ### Using Dialogue
 After loading dialogue, there are only two more lines you need to add before it is complete. `convo.Init()` can be run at any time. There is some setup that happens in this function. This will be more important later down the line when I add the ability for you to add variables to your dialogue. 
 
-`convo.Run()` is when I subscribe to the `OnItemSelect` event of the UIMenu that you provided me in the LoadDialogue function. I do it this way because if you use the same menu for the entire callout pack, I do not want to interfere with anything. Thus, only call this function when the conversation is close to taking place.
+`convo.Run()` is when I subscribe to the `OnItemSelect` event of the UIMenu that you provided me in the LoadDialogue function. I do it this way because if you use the same menu for the entire callout pack, I do not want to interfere with anything. Thus, only call this function when the conversation is close to taking place. **This does not open the menu for you.**
