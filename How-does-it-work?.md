@@ -27,7 +27,7 @@ Every dialogue session is guided by five key stages:
 
 ## Web Editor Integration
 
-To simplify the creation of complex branching dialogues, a **web-based editor** is provided. This tool allows you to construct conversations of any depth — visually linking questions, answers, and outcomes.  
+To simplify the creation of complex branching dialogues, a [custom built web editor](https://dialoguesystem.vercel.app) is provided. This tool allows you to construct conversations of any depth — visually linking questions, answers, and outcomes.  
 
 While the reference image may not display every nuance (for example, conditional responses or branching triggers), the system fully supports these advanced behaviors. Designers can define what happens when particular answers are selected, specify conditions for unlocking new dialogue paths, or set variables that influence future interactions.
 
