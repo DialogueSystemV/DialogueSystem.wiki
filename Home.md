@@ -1,5 +1,5 @@
 # Dialogue System
-> By Rohit & Vari
+By Rohit & Vari
 
 ## Overview
 
