@@ -33,6 +33,8 @@ While the reference image may not display every nuance (for example, conditional
 
 This editor enables rapid experimentation and iteration, allowing you to visualize and fine-tune the flow of interrogation-based or narrative-driven dialogues without manually managing complex link structures.
 
+![image](https://github.com/user-attachments/assets/176ff477-9acf-490b-8b97-d16385eeccc8)
+
 ---
 
 ## Summary
